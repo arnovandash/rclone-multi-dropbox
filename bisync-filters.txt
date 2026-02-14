@@ -1,0 +1,12 @@
+# macOS system files
+- .DS_Store
+- .Spotlight-V100/**
+- .Trashes/**
+- .fseventsd/**
+- ._*
+- .TemporaryItems/**
+
+# Common temp/lock files
+- ~$*
+- *.tmp
+- .~lock.*
